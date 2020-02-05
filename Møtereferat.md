@@ -16,7 +16,7 @@ Sette opp fremtidige møter
 * Onsdag 05.02.2020: 12 - 14
 * Torsdag 06.02.2020: 10 - 12
 * Fredag 07.02.2020: 10 - 12
-Deloppgave 1 og 2
+* Deloppgave 1 og 2
 
 ### Møtereferat 03.02.2020
 * Undersøk LibGdx
