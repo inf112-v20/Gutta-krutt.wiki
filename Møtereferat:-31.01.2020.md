@@ -5,10 +5,9 @@
 - Utvikler: Vegard Birkenes
 
 ### Gjort:
-Begynne på oblig 2
-Sjekke prosjektmetodikker
-Arbeidsfordeling 
-Opprette Google docs
+* Begynne på oblig 2
+* Sjekke prosjektmetodikker
+* Arbeidsfordeling 
 
 Sette opp fremtidige møter 
 * Mandag 03.02.2020: 12 -14
