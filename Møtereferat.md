@@ -1,0 +1,1 @@
+Dette er en oversikt over møtereferat gjort i INF112 gruppeoppgave!
