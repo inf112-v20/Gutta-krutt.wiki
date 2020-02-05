@@ -1,3 +1,5 @@
+### Møtereferat: 31.01.2020
+
 ## Fordeling av roller
 - Teamleder: Fredrik 
 - Kundekontakt: Oskar Marthinussen
@@ -16,4 +18,13 @@ Sette opp fremtidige møter
 * Fredag 07.02.2020: 10 - 12
 Deloppgave 1 og 2
 
+### Møtereferat 03.02.2020
+* Undersøk LibGdx
+* Minstekrav
+* Deloppgave 3
+* Finpusse deloppgave 1 og 2
 
+### Møtereferat 05.02.2020
+* Gjort Libgdx and Tiled Tutorial
+* Startet på Tiled og utvikle brett for RoboRally
+* Første push til Git
