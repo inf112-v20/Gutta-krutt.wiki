@@ -1,0 +1,1 @@
+Møtereferat for gruppen: Gutta Krutt i INF112
