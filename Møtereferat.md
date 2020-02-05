@@ -24,6 +24,8 @@ Deloppgave 1 og 2
 * Deloppgave 3
 * Finpusse deloppgave 1 og 2
 
+Fravær(Sedric Kvarnes - syk)
+
 ### Møtereferat 05.02.2020
 * Gjort Libgdx and Tiled Tutorial
 * Startet på Tiled og utvikle brett for RoboRally
