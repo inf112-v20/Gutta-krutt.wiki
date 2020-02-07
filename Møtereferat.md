@@ -30,3 +30,8 @@ Fravær(Sedric Kvarnes - syk)
 * Gjort Libgdx and Tiled Tutorial
 * Startet på Tiled og utvikle brett for RoboRally
 * Første push til Git
+* Instansiert spiller og brett
+
+## Møtereferat 07.02.2020
+* Finpuss på Oblig 1 txt dokoument
+* Gjøre det mulig å bevege spiller
