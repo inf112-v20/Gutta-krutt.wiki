@@ -35,3 +35,5 @@ Fravær(Sedric Kvarnes - syk)
 ## Møtereferat 07.02.2020
 * Finpuss på Oblig 1 txt dokoument
 * Gjøre det mulig å bevege spiller
+* Spiller kan "dø" og "vinne"
+* Spiller kan ikke forlate brettet
