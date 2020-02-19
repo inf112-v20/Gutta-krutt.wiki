@@ -44,3 +44,5 @@ Fravær(Sedric Kvarnes - syk)
 * Vegard jobber nå mer med tester fremover
 * Vi begynner på brettet idag
 * Fullført deloppgave 1. Oblig 2
+* Laget ett komplett spillbrett 
+* Begynt på kortstokk 
