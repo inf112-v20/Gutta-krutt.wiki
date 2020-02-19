@@ -37,3 +37,10 @@ Fravær(Sedric Kvarnes - syk)
 * Gjøre det mulig å bevege spiller
 * Spiller kan "dø" og "vinne"
 * Spiller kan ikke forlate brettet
+
+## Møtereferat 19.02.2020
+* Starte på Oblig 2
+* Hovedfokuset ligger på et fungerende Brett og en kortstokk
+* Vegard jobber nå mer med tester fremover
+* Vi begynner på brettet idag
+* Fullført deloppgave 1. Oblig 2
