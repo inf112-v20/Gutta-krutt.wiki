@@ -197,3 +197,19 @@ bindes sammen med eksisterende kode for å execute dem.
 * Skrive flere tester. Mange av testene til nå har vi gjort manuelt, men vi ønsker å lage flere junit tester.
 * Ønsker å få implementert en win condition.
 * Jobbe videre med game loop.
+
+## Møtereferferat 17.04.2020 (10:00 - 12:00) (Remote via Discord)
+ (Til stede: Fredrik, Sedric og Vegard)
+ * Gått gjennom vurderingen til Oblig 3
+ * Diskutert arbeidet fremover
+
+ #### Gjort ila uken
+ * Gjort om placeholder til kort
+ * Lagring av sekvens
+ * Powerdown button
+
+ #### Til neste gang:
+ * Jobbe videre med å legge sekvens
+ * Legge til player i registerScreen
+ * Legge til win condition
+ * Skal utbedre tester
